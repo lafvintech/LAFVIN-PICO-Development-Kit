@@ -42,9 +42,11 @@ Follow these steps to flash the firmware to your Pico development board:
 
 #. After successful connection, release the BOOTSEL button
 
-#. Your computer should recognize a USB storage device named **RPI-RP2**
+#. Your computer should recognize a USB storage device named **RPI-RP2**(如果你使用的是pico2/2w,会显示 **RP2350**)
 
-   .. image:: img/pico_usb.png
+   .. image:: img/pico_usb1.png
+
+   .. image:: img/pico_usb2.png
 
    .. attention::
       If the RPI-RP2 disk does not appear, please check:
